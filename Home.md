@@ -1,6 +1,6 @@
 # １０月６日
 
-* https://github.com/maskot1977/Python2020/blob/main/1.ipynb
+* [課題１](https://github.com/maskot1977/Python2020/blob/main/1.ipynb)
 
 * https://github.com/maskot1977/Python2020/blob/main/3.ipynb
 
